@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Júnior. Law, data and artificial intelligence">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Law, data and artificial intelligence">
 <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .h{animation:p 3.6s ease-in-out infinite}.f{stroke-dasharray:5 60;animation:f 5s linear infinite}
 @keyframes p{50%{opacity:.35}}@keyframes f{to{stroke-dashoffset:-130}}
@@ -107,7 +107,7 @@
 <circle cx="735" cy="25" r="4.3" fill="#7d8794"/>
 <circle cx="809" cy="190" r="4.3" fill="#7d8794"/>
 <rect x="36" y="68" width="5" height="142" fill="#f0525c"/>
-<text x="62" y="114" font-size="50" font-weight="700" fill="#f0f3f6">Júnior</text>
-<text x="63" y="159" font-size="27" font-weight="600" fill="#f0525c">Law, data and artificial intelligence</text>
-<text x="63" y="200" font-size="22" fill="#9da7b3">Tax litigation at PGE/SP · PhD student at UNICAMP</text>
+<text x="62" y="112" font-size="44" font-weight="700" fill="#f0f3f6">Law, data and</text>
+<text x="62" y="160" font-size="44" font-weight="700" fill="#f0525c">artificial intelligence</text>
+<text x="63" y="203" font-size="22" fill="#9da7b3">Tax litigation at PGE/SP · PhD student at UNICAMP</text>
 </svg>
