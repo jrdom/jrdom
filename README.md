@@ -1,6 +1,6 @@
 <a href="https://github.com/jrdom"><img src="assets/banner.svg" width="100%" alt="Júnior. Law, data and artificial intelligence. Tax litigation at PGE/SP, PhD student at UNICAMP."></a>
 
-I practiced tax law for about five years. Today I use data analysis, machine learning and automation to support tax litigation in the public sector, as **Special IT Advisor** at the São Paulo State Attorney General's Office (PGE/SP). I am also a **PhD student in Technology** at the University of Campinas (UNICAMP).
+I have worked with tax law since 2016. Today I combine that experience with data analysis, machine learning and automation to support tax litigation in the public sector, as **Special IT Advisor** at the São Paulo State Attorney General's Office (PGE/SP). I am also a **PhD student in Technology** at the University of Campinas (UNICAMP).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-c8202f?style=for-the-badge)](https://www.linkedin.com/in/jrdom/) [![Lattes CV](https://img.shields.io/badge/Lattes_CV-3d4550?style=for-the-badge)](http://lattes.cnpq.br/7450340623927965)
 
@@ -17,7 +17,7 @@ I practiced tax law for about five years. Today I use data analysis, machine lea
   </tr>
   <tr>
     <td valign="top"><img src="assets/fraud.svg" width="28" alt=""><br><b>Fraud investigation</b><br>Analysis of financial and corporate records</td>
-    <td valign="top"><img src="assets/law.svg" width="28" alt=""><br><b>Tax law</b><br>Lawsuits, administrative cases and tax debt negotiation</td>
+    <td valign="top"><img src="assets/law.svg" width="28" alt=""><br><b>Tax law</b><br>Since 2016: lawsuits, administrative cases and tax debt negotiation</td>
   </tr>
 </table>
 
@@ -38,7 +38,7 @@ I practiced tax law for about five years. Today I use data analysis, machine lea
 | 2022&nbsp;to&nbsp;2023 | Tax Lawyer | Oliveira e Olivi Advogados Associados |
 | 2019&nbsp;to&nbsp;2022 | Tax Lawyer, then Tax Coordinator | Fradema Consultores |
 | 2018&nbsp;to&nbsp;2019 | Lawyer, credit recovery | Vaz de Almeida Advogados |
-| 2016&nbsp;to&nbsp;2018 | Law Intern | Finocchio & Ustra Sociedade de Advogados |
+| 2016&nbsp;to&nbsp;2018 | Law Intern, tax | Finocchio & Ustra Sociedade de Advogados |
 | 2016 | Law Intern | Federal Court of the 3rd Region |
 
 </details>
