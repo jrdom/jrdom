@@ -1,4 +1,4 @@
-<a href="https://github.com/jrdom"><img src="assets/header.svg" width="100%" alt="Júnior Law, data and artificial intelligence. Tax litigation at PGE/SP, PhD student at UNICAMP."></a>
+<a href="https://github.com/jrdom"><img src="assets/header.svg" width="100%" alt="Júnior. Law, data and artificial intelligence. Tax litigation at PGE/SP, PhD student at UNICAMP."></a>
 
 I practiced tax law for about five years. Today I use data analysis, machine learning and automation to support tax litigation in the public sector, as **Special IT Advisor** at the São Paulo State Attorney General's Office (PGE/SP). I am also a **PhD student in Technology** at the University of Campinas (UNICAMP).
 
